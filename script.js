@@ -117,3 +117,41 @@ function closeModal() {
   document.getElementById("modal").style.display = "none";
 }
 
+// ===============================
+// Fullscreen Image Viewer Logic
+// ===============================
+const viewer = document.getElementById("imgViewer");
+const viewerImg = document.getElementById("viewerImg");
+const imgClose = document.getElementById("imgClose");
+
+// Open fullscreen on image click
+document.querySelectorAll(".images img").forEach(img => {
+  img.addEventListener("click", () => {
+    viewerImg.src = img.src;
+    viewer.style.display = "flex";
+    document.body.style.overflow = "hidden";
+  });
+});
+
+// Close function
+function closeViewer() {
+  viewer.style.display = "none";
+  document.body.style.overflow = "auto";
+}
+
+// Close on ❌ click
+imgClose.addEventListener("click", closeViewer);
+
+// Close on background click
+viewer.addEventListener("click", (e) => {
+  if (e.target === viewer) {
+    closeViewer();
+  }
+});
+
+// Close on ESC key
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    closeViewer();
+  }
+});
