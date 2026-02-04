@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="romantic.mp3" type="audio/mp3">
+</audio>
+
+<div class="card">
+  <h1 class="bounce">Hey <span id="name">Riya</span> 🌸</h1>
+  <h2 class="pulse">Will you be my Valentine? 💌</h2>
+
+  <div class="buttons">
+    <button id="yesBtn" onclick="yesClick()">Yes 💖</button>
+    <button id="noBtn"
+      onmouseover="smartNo()"
+      ontouchstart="smartNo()">No 💔</button>
+  </div>
+
+  <div id="result"></div>
+  <!-- Surprise Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">×</span>
+    <h2>💖 Surprise 💖</h2>
+    <p>Tum meri zindagi ka wo bug ho,
+    Jo fix karne ka mann hi nahi karta 😄
+    Aur har refresh ke baad bhi,
+    Dil sirf tumhi ko load karta 🌸</p>
+
+    <div class="images">
+      <img src="riya1.jpg" alt="xxx">
+      <img src="riya2.jpg">
+      <img src="riya3.jpg">
+    </div>
+  </div>
+</div>
+
+<canvas id="confetti"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
